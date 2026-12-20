@@ -2,6 +2,8 @@
 
 新生 means rebirth. Shinsei Crates is a premium anime subscription box I'm building from Lahore. I own the brand and run it alone, so this repository is where its design system lives in the open.
 
+**Live store:** [shinseicrates.store](https://shinseicrates.store)
+
 ![Shinsei Crates logo kit](kit/PNG/00-logo-kit-overview.png)
 
 ---
@@ -36,7 +38,7 @@ Thirteen marks in each format: the primary horizontal lockup, a stacked version,
 
 **Coming next**
 
-Box designs, packaging, the Instagram carousel templates and the storefront, as each piece is ready to show.
+Box designs, packaging, the Instagram carousel templates and the storefront source, as each piece is ready to show.
 
 ---
 
