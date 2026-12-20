@@ -1,18 +1,28 @@
 ## Shinsei Crates
 
-新生 means rebirth. Shinsei Crates is a premium anime subscription box I'm building from Lahore. I own the brand and run it alone, so this repository is where its design system lives in the open.
+新生 means rebirth. Shinsei Crates is a premium anime subscription box I'm building from Lahore. I run it alone, so the brand has to run on systems, not on me redesigning things by hand. This repository holds those systems.
 
 **Live store:** [shinseicrates.store](https://shinseicrates.store)
 
-![Shinsei Crates logo kit](kit/PNG/00-logo-kit-overview.png)
+![The Shinsei carousel set, rendered from one template](carousel/carousel-overview.jpg)
 
 ---
 
-**The idea**
+**What's in here**
+
+| Folder | What it is |
+|---|---|
+| [`carousel/`](carousel) | A template engine that renders all 21 Instagram carousel slides from one data file, fits the type and checks every layout before saving. |
+| [`store/`](store) | The source of shinseicrates.store: a single page, no framework, with the crate builder for all three tiers. |
+| [`kit/`](kit) | The logo kit: 13 marks in SVG, PDF and PNG, with usage rules. |
+
+**The carousel engine**
+
+Changing a price or a line of copy used to mean fixing it on every slide by hand. Now the copy lives in one JSON file and one command rebuilds the whole set. The script also refuses to save a slide where text runs outside the frame or two blocks collide, which is exactly the kind of error that slips through when you design 21 slides by hand. [How it works →](carousel)
+
+**The idea behind the brand**
 
 Most anime merch boxes look like a toy aisle. Shinsei goes the other way: an editorial, almost archival look, closer to a Japanese print house than a fan shop. The kanji leads, the wordmark follows, and the colours come from lacquer and gold leaf instead of neon.
-
-**Palette**
 
 | Colour | Hex |
 |---|---|
@@ -21,24 +31,6 @@ Most anime merch boxes look like a toy aisle. Shinsei goes the other way: an edi
 | Crimson Deep | `#8B0000` |
 | Gold | `#D4A64A` |
 | Cream | `#F5F0E8` |
-
----
-
-**What's in this repository**
-
-```
-kit/
-├── SVG/   vector, for the web
-├── PDF/   vector, for print and handoff
-├── PNG/   2000px raster, for social
-└── README.md   usage rules and file index
-```
-
-Thirteen marks in each format: the primary horizontal lockup, a stacked version, the kanji icon, a seal, the wordmark alone and favicons. [kit/README.md](kit/README.md) explains which one to use where.
-
-**Coming next**
-
-Box designs, packaging, the Instagram carousel templates and the storefront source, as each piece is ready to show.
 
 ---
 
