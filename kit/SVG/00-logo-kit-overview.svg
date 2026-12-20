@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1800 2800" width="1800" height="2800">
+<rect width="1800" height="2800" fill="#f5f0e8"/>
+
+<text x="100" y="140" style="font-family:Noto Serif CJK JP, Noto Serif, serif;font-size:44px;fill:#1a0907;font-weight:500;letter-spacing:6px">SHINSEI · CRATES</text>
+<text x="100" y="180" style="font-family:Noto Sans, Helvetica, Arial, sans-serif;font-size:13px;fill:#8b0000;font-weight:500;letter-spacing:8px">LOGO KIT  ·  v1.0  ·  MMXXVI</text>
+<line x1="100" y1="220" x2="1700" y2="220" stroke="#1a0907" stroke-width="1" opacity="0.2"/>
+
+<!-- 01 Primary horizontal LIGHT -->
+<text x="100" y="290" style="font-family:Noto Sans, Helvetica, Arial, sans-serif;font-size:11px;fill:#8b0000;font-weight:500;letter-spacing:6px">01  ·  PRIMARY HORIZONTAL  ·  LIGHT</text>
+<rect x="100" y="310" width="1600" height="500" fill="#1a0907"/>
+<g transform="translate(100, 310)">
+  <text x="280" y="320" text-anchor="middle" style="font-family:Noto Serif CJK JP, Noto Serif, serif;font-size:220px;fill:#d4a64a;font-weight:500">新生</text>
+  <line x1="480" y1="160" x2="480" y2="340" stroke="#d4a64a" stroke-width="1" opacity="0.35"/>
+  <text x="560" y="240" style="font-family:Noto Serif CJK JP, Noto Serif, serif;font-size:60px;fill:#f5f0e8;font-weight:500;letter-spacing:8px">SHINSEI</text>
+  <text x="930" y="240" style="font-family:Noto Serif CJK JP, Noto Serif, serif;font-size:46px;fill:#d4a64a;font-weight:400">·</text>
+  <text x="990" y="240" style="font-family:Noto Serif CJK JP, Noto Serif, serif;font-size:60px;fill:#f5f0e8;font-weight:500;letter-spacing:8px">CRATES</text>
+  <text x="560" y="290" style="font-family:Noto Serif CJK JP, Noto Serif, serif;font-size:18px;fill:#f5f0e8;font-weight:300;letter-spacing:3px;font-style:italic;opacity:0.8">anime, treated as taste.</text>
+  <text x="560" y="335" style="font-family:Noto Sans, Helvetica, Arial, sans-serif;font-size:11px;fill:#d4a64a;font-weight:500;letter-spacing:6px">LAHORE  ·  MMXXVI</text>
+</g>
+
+<!-- 02 Primary horizontal DARK -->
+<text x="100" y="870" style="font-family:Noto Sans, Helvetica, Arial, sans-serif;font-size:11px;fill:#8b0000;font-weight:500;letter-spacing:6px">02  ·  PRIMARY HORIZONTAL  ·  DARK</text>
+<rect x="100" y="890" width="1600" height="500" fill="#f5f0e8" stroke="#1a0907" stroke-width="1" opacity="0.4"/>
+<g transform="translate(100, 890)">
+  <text x="280" y="320" text-anchor="middle" style="font-family:Noto Serif CJK JP, Noto Serif, serif;font-size:220px;fill:#8b0000;font-weight:500">新生</text>
+  <line x1="480" y1="160" x2="480" y2="340" stroke="#8b0000" stroke-width="1" opacity="0.4"/>
+  <text x="560" y="240" style="font-family:Noto Serif CJK JP, Noto Serif, serif;font-size:60px;fill:#1a0907;font-weight:500;letter-spacing:8px">SHINSEI</text>
+  <text x="930" y="240" style="font-family:Noto Serif CJK JP, Noto Serif, serif;font-size:46px;fill:#8b0000;font-weight:400">·</text>
+  <text x="990" y="240" style="font-family:Noto Serif CJK JP, Noto Serif, serif;font-size:60px;fill:#1a0907;font-weight:500;letter-spacing:8px">CRATES</text>
+  <text x="560" y="290" style="font-family:Noto Serif CJK JP, Noto Serif, serif;font-size:18px;fill:#1a0907;font-weight:300;letter-spacing:3px;font-style:italic;opacity:0.8">anime, treated as taste.</text>
+  <text x="560" y="335" style="font-family:Noto Sans, Helvetica, Arial, sans-serif;font-size:11px;fill:#8b0000;font-weight:500;letter-spacing:6px">LAHORE  ·  MMXXVI</text>
+</g>
+
+<!-- 03 Marks grid -->
+<text x="100" y="1450" style="font-family:Noto Sans, Helvetica, Arial, sans-serif;font-size:11px;fill:#8b0000;font-weight:500;letter-spacing:6px">03  ·  MARKS  ·  STACKED  ·  ICON  ·  SEAL  ·  FAVICON</text>
+
+<!-- Stacked thumbnail with corrected spacing -->
+<rect x="100" y="1470" width="380" height="480" fill="#1a0907"/>
+<g transform="translate(100, 1470) scale(0.42)">
+  <text x="450" y="400" text-anchor="middle" style="font-family:Noto Serif CJK JP, Noto Serif, serif;font-size:260px;fill:#d4a64a;font-weight:500">新生</text>
+  <line x1="350" y1="540" x2="550" y2="540" stroke="#d4a64a" stroke-width="2" opacity="0.5"/>
+  <text x="450" y="660" text-anchor="middle" style="font-family:Noto Serif CJK JP, Noto Serif, serif;font-size:54px;fill:#f5f0e8;font-weight:500;letter-spacing:14px">SHINSEI</text>
+  <text x="450" y="720" text-anchor="middle" style="font-family:Noto Serif CJK JP, Noto Serif, serif;font-size:30px;fill:#d4a64a;font-weight:400;letter-spacing:18px">CRATES</text>
+  <text x="450" y="820" text-anchor="middle" style="font-family:Noto Serif CJK JP, Noto Serif, serif;font-size:18px;fill:#f5f0e8;font-weight:300;letter-spacing:3px;font-style:italic;opacity:0.8">anime, treated as taste.</text>
+  <text x="450" y="890" text-anchor="middle" style="font-family:Noto Sans, Helvetica, Arial, sans-serif;font-size:11px;fill:#d4a64a;font-weight:500;letter-spacing:8px">LAHORE  ·  MMXXVI</text>
+</g>
+
+<!-- Icon thumbnail -->
+<rect x="510" y="1470" width="380" height="480" fill="#1a0907"/>
+<text x="700" y="1770" text-anchor="middle" style="font-family:Noto Serif CJK JP, Noto Serif, serif;font-size:240px;fill:#d4a64a;font-weight:500">新生</text>
+
+<!-- Seal thumbnail -->
+<rect x="920" y="1470" width="380" height="480" fill="#1a0907"/>
+<g transform="translate(920, 1470) scale(0.42)">
+  <circle cx="450" cy="540" r="380" fill="none" stroke="#d4a64a" stroke-width="6"/>
+  <circle cx="450" cy="540" r="360" fill="none" stroke="#d4a64a" stroke-width="2" opacity="0.4"/>
+  <text x="450" y="630" text-anchor="middle" style="font-family:Noto Serif CJK JP, Noto Serif, serif;font-size:300px;fill:#d4a64a;font-weight:500">新生</text>
+  <defs><path id="kit-curve-2" d="M 130,540 A 320,320 0 0 0 770,540" fill="none"/></defs>
+  <text style="font-family:Noto Sans, Helvetica, Arial, sans-serif;font-size:22px;fill:#d4a64a;font-weight:500;letter-spacing:14px">
+    <textPath href="#kit-curve-2" startOffset="50%" text-anchor="middle">SHINSEI · CRATES · LAHORE</textPath>
+  </text>
+</g>
+
+<!-- Favicon thumbnail -->
+<rect x="1330" y="1470" width="380" height="480" fill="#1a0907"/>
+<text x="1520" y="1790" text-anchor="middle" style="font-family:Noto Serif CJK JP, Noto Serif, serif;font-size:340px;fill:#d4a64a;font-weight:500">新</text>
+
+<!-- 04 Wordmark only with corrected spacing -->
+<text x="100" y="2010" style="font-family:Noto Sans, Helvetica, Arial, sans-serif;font-size:11px;fill:#8b0000;font-weight:500;letter-spacing:6px">04  ·  WORDMARK ONLY</text>
+<rect x="100" y="2030" width="1600" height="280" fill="#1a0907"/>
+<g transform="translate(100, 2030)">
+  <text x="380" y="170" style="font-family:Noto Serif CJK JP, Noto Serif, serif;font-size:64px;fill:#f5f0e8;font-weight:500;letter-spacing:14px">SHINSEI</text>
+  <text x="780" y="170" style="font-family:Noto Serif CJK JP, Noto Serif, serif;font-size:48px;fill:#d4a64a;font-weight:400">·</text>
+  <text x="850" y="170" style="font-family:Noto Serif CJK JP, Noto Serif, serif;font-size:64px;fill:#f5f0e8;font-weight:500;letter-spacing:14px">CRATES</text>
+  <text x="800" y="230" text-anchor="middle" style="font-family:Noto Sans, Helvetica, Arial, sans-serif;font-size:12px;fill:#d4a64a;font-weight:500;letter-spacing:10px">LAHORE  ·  MMXXVI</text>
+</g>
+
+<!-- 05 Palette -->
+<text x="100" y="2410" style="font-family:Noto Sans, Helvetica, Arial, sans-serif;font-size:11px;fill:#8b0000;font-weight:500;letter-spacing:6px">05  ·  PALETTE</text>
+<g transform="translate(100, 2440)">
+  <rect x="0" y="0" width="300" height="170" fill="#1a0907"/>
+  <text x="150" y="200" text-anchor="middle" style="font-family:Noto Sans, Helvetica, Arial, sans-serif;font-size:11px;fill:#1a0907;font-weight:500;letter-spacing:4px">INK</text>
+  <text x="150" y="218" text-anchor="middle" style="font-family:Noto Sans, Helvetica, Arial, sans-serif;font-size:10px;fill:#1a0907;font-weight:400;letter-spacing:2px;opacity:0.7">#1A0907</text>
+  <rect x="325" y="0" width="300" height="170" fill="#5a1a14"/>
+  <text x="475" y="200" text-anchor="middle" style="font-family:Noto Sans, Helvetica, Arial, sans-serif;font-size:11px;fill:#1a0907;font-weight:500;letter-spacing:4px">CRIMSON</text>
+  <text x="475" y="218" text-anchor="middle" style="font-family:Noto Sans, Helvetica, Arial, sans-serif;font-size:10px;fill:#1a0907;font-weight:400;letter-spacing:2px;opacity:0.7">#5A1A14</text>
+  <rect x="650" y="0" width="300" height="170" fill="#8b0000"/>
+  <text x="800" y="200" text-anchor="middle" style="font-family:Noto Sans, Helvetica, Arial, sans-serif;font-size:11px;fill:#1a0907;font-weight:500;letter-spacing:4px">CRIMSON DEEP</text>
+  <text x="800" y="218" text-anchor="middle" style="font-family:Noto Sans, Helvetica, Arial, sans-serif;font-size:10px;fill:#1a0907;font-weight:400;letter-spacing:2px;opacity:0.7">#8B0000</text>
+  <rect x="975" y="0" width="300" height="170" fill="#d4a64a"/>
+  <text x="1125" y="200" text-anchor="middle" style="font-family:Noto Sans, Helvetica, Arial, sans-serif;font-size:11px;fill:#1a0907;font-weight:500;letter-spacing:4px">GOLD</text>
+  <text x="1125" y="218" text-anchor="middle" style="font-family:Noto Sans, Helvetica, Arial, sans-serif;font-size:10px;fill:#1a0907;font-weight:400;letter-spacing:2px;opacity:0.7">#D4A64A</text>
+  <rect x="1300" y="0" width="300" height="170" fill="#f5f0e8" stroke="#1a0907" stroke-width="1"/>
+  <text x="1450" y="200" text-anchor="middle" style="font-family:Noto Sans, Helvetica, Arial, sans-serif;font-size:11px;fill:#1a0907;font-weight:500;letter-spacing:4px">CREAM</text>
+  <text x="1450" y="218" text-anchor="middle" style="font-family:Noto Sans, Helvetica, Arial, sans-serif;font-size:10px;fill:#1a0907;font-weight:400;letter-spacing:2px;opacity:0.7">#F5F0E8</text>
+</g>
+
+<line x1="100" y1="2720" x2="1700" y2="2720" stroke="#1a0907" stroke-width="1" opacity="0.2"/>
+<text x="100" y="2760" style="font-family:Noto Serif CJK JP, Noto Serif, serif;font-size:14px;fill:#1a0907;font-weight:300;letter-spacing:2px;font-style:italic">@shinseicrates  ·  shinseicrates@gmail.com</text>
+<text x="1700" y="2760" text-anchor="end" style="font-family:Noto Sans, Helvetica, Arial, sans-serif;font-size:11px;fill:#8b0000;font-weight:500;letter-spacing:6px">LAHORE  ·  MMXXVI</text>
+</svg>

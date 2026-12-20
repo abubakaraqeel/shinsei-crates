@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 900" width="900" height="900">
+  <rect width="900" height="900" fill="#f5f0e8"/>
+  <!-- Outer ring -->
+  <circle cx="450" cy="450" r="380" fill="none" stroke="#8b0000" stroke-width="3"/>
+  <!-- Inner ring (subtle decorative) -->
+  <circle cx="450" cy="450" r="360" fill="none" stroke="#8b0000" stroke-width="1" opacity="0.4"/>
+
+  <!-- KANJI -->
+  <text x="450" y="540" text-anchor="middle"
+    style="font-family:Noto Serif CJK JP, Noto Serif, serif;font-size:300px;fill:#8b0000;font-weight:500">新生</text>
+
+  <!-- Curved label at bottom of seal -->
+  <defs>
+    <path id="seal-curve" d="M 130,450 A 320,320 0 0 0 770,450" fill="none"/>
+  </defs>
+  <text style="font-family:Noto Sans, Helvetica, Arial, sans-serif;font-size:22px;fill:#8b0000;font-weight:500;letter-spacing:14px">
+    <textPath href="#seal-curve" startOffset="50%" text-anchor="middle">SHINSEI · CRATES · LAHORE</textPath>
+  </text>
+</svg>
