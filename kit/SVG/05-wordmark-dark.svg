@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 320" width="1400" height="320">
+  <rect width="1400" height="320" fill="#f5f0e8"/>
+  <text x="380" y="170"
+    style="font-family:Noto Serif CJK JP, Noto Serif, serif;font-size:64px;fill:#1a0907;font-weight:500;letter-spacing:14px">SHINSEI</text>
+  <text x="780" y="170"
+    style="font-family:Noto Serif CJK JP, Noto Serif, serif;font-size:48px;fill:#8b0000;font-weight:400">·</text>
+  <text x="850" y="170"
+    style="font-family:Noto Serif CJK JP, Noto Serif, serif;font-size:64px;fill:#1a0907;font-weight:500;letter-spacing:14px">CRATES</text>
+  <text x="700" y="230" text-anchor="middle"
+    style="font-family:Noto Sans, Helvetica, Arial, sans-serif;font-size:12px;fill:#8b0000;font-weight:500;letter-spacing:10px">LAHORE  ·  MMXXVI</text>
+</svg>

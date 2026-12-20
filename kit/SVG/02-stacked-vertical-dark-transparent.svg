@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1100" width="900" height="1100">
+  
+  <text x="450" y="400" text-anchor="middle"
+    style="font-family:Noto Serif CJK JP, Noto Serif, serif;font-size:260px;fill:#8b0000;font-weight:500">新生</text>
+  <line x1="350" y1="540" x2="550" y2="540" stroke="#8b0000" stroke-width="1" opacity="0.5"/>
+  <text x="450" y="660" text-anchor="middle"
+    style="font-family:Noto Serif CJK JP, Noto Serif, serif;font-size:54px;fill:#1a0907;font-weight:500;letter-spacing:14px">SHINSEI</text>
+  <text x="450" y="720" text-anchor="middle"
+    style="font-family:Noto Serif CJK JP, Noto Serif, serif;font-size:30px;fill:#8b0000;font-weight:400;letter-spacing:18px">CRATES</text>
+  <text x="450" y="820" text-anchor="middle"
+    style="font-family:Noto Serif CJK JP, Noto Serif, serif;font-size:18px;fill:#1a0907;font-weight:300;letter-spacing:3px;font-style:italic;opacity:0.8">anime, treated as taste.</text>
+  <text x="450" y="890" text-anchor="middle"
+    style="font-family:Noto Sans, Helvetica, Arial, sans-serif;font-size:11px;fill:#8b0000;font-weight:500;letter-spacing:8px">LAHORE  ·  MMXXVI</text>
+</svg>
