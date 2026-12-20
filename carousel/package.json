@@ -1,0 +1,9 @@
+{
+  "name": "shinsei-carousel",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Renders the Shinsei Crates Instagram carousels from one template and one data file.",
+  "scripts": { "render": "node render.mjs" },
+  "dependencies": { "playwright-core": "^1.49.0" }
+}

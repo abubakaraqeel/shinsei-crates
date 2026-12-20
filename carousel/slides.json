@@ -1,0 +1,159 @@
+{
+  "site": "shinseicrates.store",
+  "handle": "@shinseicrates · WhatsApp in bio",
+  "tiers": [
+    {
+      "id": "chibi",
+      "kana": "ちびクレート",
+      "name": "Chibi",
+      "slides": [
+        {
+          "type": "cover",
+          "tagline": "Where a collection begins.",
+          "body": "One anime. Four random items. A compact crate for the collector who wants the ritual without overthinking the build.",
+          "spec": "1 anime · 4 random items",
+          "price": "PKR 3,000"
+        },
+        {
+          "type": "what",
+          "headline": "A small, deliberate selection.",
+          "body": "Drawn from a single world, sealed, unannounced, and made to be opened slowly. The quietest way in.",
+          "stat": "4",
+          "statLabel": "random items from one anime world"
+        },
+        {
+          "type": "step",
+          "title": "Choose Chibi",
+          "body": "Select the compact crate. Chibi is fixed at one anime and four random items, so the mystery stays intact.",
+          "tags": ["1 anime", "4 random items", "PKR 3,000"]
+        },
+        {
+          "type": "step",
+          "title": "Name your world",
+          "body": "Pick the anime you want the crate to orbit around. We keep the selection focused, not scattered.",
+          "tags": ["Attack on Titan", "Jujutsu Kaisen", "One Piece + more"]
+        },
+        {
+          "type": "step",
+          "theme": "cream",
+          "title": "We curate it",
+          "body": "Our team chooses the four items for you, then seals the box without announcing the contents.",
+          "tags": ["No item picking", "No overbuilding", "Pure mystery"]
+        },
+        {
+          "type": "step",
+          "title": "Place the order",
+          "body": "Enter your delivery details, choose Cash on Delivery or Bank Transfer, and submit your crate request.",
+          "tags": ["COD", "Bank Transfer", "Lahore · Pakistan"]
+        },
+        {
+          "type": "cta",
+          "headline": "Begin quietly.",
+          "body": "Choose Chibi when you want the mystery at its purest: one world, four items, sealed by hand in Lahore."
+        }
+      ]
+    },
+    {
+      "id": "shonen",
+      "kana": "少年クレート",
+      "name": "Shōnen",
+      "slides": [
+        {
+          "type": "cover",
+          "tagline": "The centre of our practice.",
+          "body": "Up to four anime worlds. One to seven customisable items. The standard Shinsei experience, built around your taste.",
+          "spec": "Up to 4 animes · 1–7 customisable items",
+          "price": "Minimum spend PKR 5,500"
+        },
+        {
+          "type": "what",
+          "theme": "crimson",
+          "headline": "Our centre of gravity.",
+          "body": "Weighted and dressed, drawn from several worlds at once. The box we would hand a stranger first, and the one most collectors return to.",
+          "stat": "7",
+          "statLabel": "customisable item slots, with a PKR 5,500 minimum spend"
+        },
+        {
+          "type": "step",
+          "title": "Choose Shōnen",
+          "body": "Select the standard crate. This is the flexible middle tier: enough range to feel personal, still edited tightly.",
+          "tags": ["Up to 4 animes", "1–7 items", "Min PKR 5,500"]
+        },
+        {
+          "type": "step",
+          "title": "Select your worlds",
+          "body": "Choose up to four anime titles. Keep it focused, or build a balanced mix across your favourites.",
+          "tags": ["Focused build", "Mixed universe", "Collector-led"]
+        },
+        {
+          "type": "step",
+          "title": "Customise items",
+          "body": "Build the crate item by item. Choose what goes in, from apparel and posters to figures and key rings.",
+          "tags": ["T-shirt", "Poster", "Figure", "Key ring"]
+        },
+        {
+          "type": "step",
+          "title": "Check out",
+          "body": "Once your total reaches the minimum spend, submit the order and choose Cash on Delivery or Bank Transfer.",
+          "tags": ["COD", "Bank Transfer", "Email confirmation"]
+        },
+        {
+          "type": "cta",
+          "headline": "Build the standard.",
+          "body": "Choose Shōnen when you want control without losing the ceremony: your worlds, your items, our sealed presentation."
+        }
+      ]
+    },
+    {
+      "id": "otaku",
+      "kana": "オタクボックス",
+      "name": "Otaku",
+      "slides": [
+        {
+          "type": "cover",
+          "tagline": "For the serious collector.",
+          "body": "Up to ten anime worlds. One to eleven customisable items. The full measure for the collector who wants the crate to feel complete.",
+          "spec": "Up to 10 animes · 1–11 customisable items",
+          "price": "Minimum spend PKR 12,000"
+        },
+        {
+          "type": "what",
+          "headline": "A library in a single box.",
+          "body": "The widest reach of worlds we offer, sealed without a manifest. We do not list what waits inside, and that is rather the point.",
+          "stat": "11",
+          "statLabel": "customisable item slots, with a PKR 12,000 minimum spend"
+        },
+        {
+          "type": "step",
+          "title": "Choose Otaku",
+          "body": "Select the devoted crate. This is the widest Shinsei build, made for serious collectors and bigger shelves.",
+          "tags": ["Up to 10 animes", "1–11 items", "Min PKR 12,000"]
+        },
+        {
+          "type": "step",
+          "title": "Build the range",
+          "body": "Choose up to ten anime titles. Go broad, or let one dominant universe lead the collection.",
+          "tags": ["Wide build", "Deep build", "Collector scale"]
+        },
+        {
+          "type": "step",
+          "title": "Curate every slot",
+          "body": "Use the item slots to shape the box yourself: apparel, manga, posters, figures, key rings, and more.",
+          "tags": ["Manga", "T-shirt", "Poster", "Figure", "Key ring"]
+        },
+        {
+          "type": "step",
+          "title": "Confirm payment",
+          "body": "Submit your order, then pay through Bank Transfer or select Cash on Delivery where available.",
+          "tags": ["Bank Transfer", "COD", "Preparing after confirmation"]
+        },
+        {
+          "type": "cta",
+          "theme": "red",
+          "headline": "Take the full measure.",
+          "body": "Choose Otaku when the box is not just a purchase, but a statement of devotion: wide, deliberate, and made to be kept."
+        }
+      ]
+    }
+  ]
+}

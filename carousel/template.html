@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Shinsei Crates carousel template</title>
+<style>
+  @font-face { font-family: "Cormorant Garamond"; font-weight: 500; src: url(fonts/cormorant-garamond-latin-500-normal.woff2) format("woff2"); }
+  @font-face { font-family: "Cormorant Garamond"; font-weight: 500; src: url(fonts/cormorant-garamond-latin-ext-500-normal.woff2) format("woff2"); unicode-range: U+0100-024F; }
+  @font-face { font-family: "Cormorant Garamond"; font-weight: 600; src: url(fonts/cormorant-garamond-latin-600-normal.woff2) format("woff2"); }
+  @font-face { font-family: "Cormorant Garamond"; font-weight: 600; src: url(fonts/cormorant-garamond-latin-ext-600-normal.woff2) format("woff2"); unicode-range: U+0100-024F; }
+  @font-face { font-family: "Cormorant Garamond"; font-weight: 500; font-style: italic; src: url(fonts/cormorant-garamond-latin-500-italic.woff2) format("woff2"); }
+  @font-face { font-family: "Space Mono"; src: url(fonts/space-mono-latin-400-normal.woff2) format("woff2"); }
+  @font-face { font-family: "Hanken Grotesk"; src: url(fonts/hanken-grotesk-latin-400-normal.woff2) format("woff2"); }
+  @font-face { font-family: "Shinsei Kanji"; src: url(fonts/noto-serif-jp-shinsei-subset.woff2) format("woff2"); }
+
+  :root {
+    --ink: #1F100D;
+    --margin: #5E2119;
+    --crimson: #5A1A14;
+    --red: #8B0000;
+    --gold: #C6A24C;
+    --cream: #F5F0E8;
+    --taupe: #857B73;
+    --bg: var(--ink);
+    --text: var(--cream);
+    --accent: var(--gold);
+    --line: rgba(198, 162, 76, .85);
+    --muted: rgba(245, 240, 232, .62);
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 1080px; height: 1350px; background: var(--margin); }
+
+  .slide { position: relative; width: 1080px; height: 1350px; background: var(--margin); overflow: hidden; }
+  .slide.theme-cream  { --bg: #F5F1E9; --text: var(--ink); --accent: var(--red); --line: rgba(139, 0, 0, .55); --muted: rgba(31, 16, 13, .6); }
+  .slide.theme-crimson { --bg: #5E2219; }
+  .slide.theme-red    { --bg: #8E0909; --line: rgba(212, 166, 74, .9); }
+
+  .paper { position: absolute; inset: 0 24px; background: var(--bg); }
+  .paper::after { /* fine paper grain, kept subtle */
+    content: ""; position: absolute; inset: 0; opacity: .05; pointer-events: none;
+    background-image: repeating-linear-gradient(0deg, rgba(255,255,255,.5) 0 1px, transparent 1px 3px);
+  }
+  .frame-outer { position: absolute; left: 60px; right: 60px; top: 58px; bottom: 58px; border: 1.5px solid var(--line); }
+  .frame-inner { position: absolute; left: 78px; right: 78px; top: 76px; bottom: 76px; border: 1px solid var(--line); opacity: .8; }
+
+  /* the safe area every text block must stay inside */
+  .content { position: absolute; left: 100px; right: 100px; top: 100px; bottom: 100px; display: flex; flex-direction: column; color: var(--text); }
+
+  .head { display: flex; justify-content: space-between; align-items: flex-start; height: 120px; flex: none; }
+  .wordmark { font: 500 17px/1 "Cormorant Garamond", serif; letter-spacing: .32em; text-transform: uppercase; margin-top: 18px; color: var(--text); opacity: .9; }
+  .kanji-mark { font: 400 72px/1 "Shinsei Kanji", serif; color: var(--accent); opacity: .9; }
+  .seal { width: 112px; height: 112px; border: 1.5px solid var(--accent); border-radius: 50%; display: grid; place-items: center;
+          font: 400 44px/1 "Shinsei Kanji", serif; color: var(--accent); }
+
+  .body { flex: 1; display: flex; flex-direction: column; min-height: 0; }
+  .foot { display: flex; justify-content: space-between; font: 400 15px/1 "Space Mono", monospace; letter-spacing: .08em; color: var(--muted); flex: none; height: 24px; align-items: flex-end; }
+
+  .mono { font: 400 17px/1.3 "Space Mono", monospace; letter-spacing: .12em; text-transform: uppercase; }
+  .eyebrow { color: var(--accent); margin-top: 40px; }
+
+  /* cover */
+  .kana { font: 400 46px/1.1 "Shinsei Kanji", serif; color: var(--accent); margin-top: 50px; letter-spacing: .04em; }
+  .the { margin-top: 26px; color: var(--muted); }
+  .tier-name { font: 500 150px/1 "Cormorant Garamond", serif; letter-spacing: .01em; margin-top: 14px; white-space: nowrap; }
+  .rule { height: 2px; background: var(--accent); margin-top: 22px; }
+  .tier-rule { width: 340px; }
+  .tagline { font: 500 italic 50px/1.15 "Cormorant Garamond", serif; color: var(--accent); margin-top: 44px; }
+  .lede { font: 500 38px/1.32 "Cormorant Garamond", serif; margin-top: 34px; max-width: 700px; }
+
+  .panel { margin-top: auto; margin-bottom: 34px; border: 1.5px solid var(--line); padding: 30px 34px; }
+  .panel .price { font: 600 56px/1 "Cormorant Garamond", serif; margin-top: 18px; }
+  .panel .stat { font: 600 72px/1 "Cormorant Garamond", serif; color: var(--accent); }
+  .panel .stat-label { font: 400 21px/1.4 "Hanken Grotesk", sans-serif; margin-top: 12px; color: var(--text); opacity: .85; }
+  .panel .spec { color: var(--muted); }
+  .panel .site { font: 600 52px/1.1 "Cormorant Garamond", serif; margin-top: 14px; }
+  .panel .handle { font: 400 20px/1.4 "Hanken Grotesk", sans-serif; color: var(--muted); margin-top: 8px; }
+
+  /* what it is */
+  .headline { font: 500 84px/1.06 "Cormorant Garamond", serif; margin-top: 22px; }
+  .what .lede { margin-top: 40px; }
+
+  /* steps */
+  .step-num { font: 500 150px/.9 "Cormorant Garamond", serif; color: var(--accent); margin-top: 60px; }
+  .step-title { font: 600 84px/1.05 "Cormorant Garamond", serif; margin-top: 18px; }
+  .step-rule { width: 180px; margin-top: 30px; }
+  .step .lede { margin-top: 40px; font-size: 42px; }
+  .tags { display: flex; flex-direction: column; align-items: flex-start; gap: 18px; margin-top: auto; margin-bottom: 40px; }
+  .tag { border: 1.5px solid var(--line); border-radius: 999px; padding: 15px 34px; color: var(--accent); font-size: 16px; }
+
+  /* call to action */
+  .big-kanji { font: 400 230px/1 "Shinsei Kanji", serif; color: var(--accent); margin-top: 10px; opacity: .95; }
+  .cta .headline { margin-top: 44px; }
+  .cta .lede { margin-top: 34px; }
+</style>
+</head>
+<body>
+<div id="root"></div>
+<script>
+const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+
+// Builds one slide from data. Every text block that must stay inside the frame
+// is marked data-block; headlines that must fit on set lines are marked data-fit.
+window.renderSlide = function ({ site, handle, tier, slide, index, total }) {
+  const page = String(index + 1).padStart(2, "0") + "/" + String(total).padStart(2, "0");
+  const stepNo = String(index - 1).padStart(2, "0");
+  let head = `<div class="wordmark" data-block>Shinsei · Crates</div><div class="kanji-mark" data-block>新生</div>`;
+  let inner = "";
+
+  if (slide.type === "cover") {
+    inner = `
+      <div class="kana" data-block>${esc(tier.kana)}</div>
+      <div class="mono the" data-block>The</div>
+      <div class="tier-name" data-block data-fit="1">${esc(tier.name.toUpperCase())}</div>
+      <div class="rule tier-rule"></div>
+      <div class="tagline" data-block data-fit="1">${esc(slide.tagline)}</div>
+      <div class="lede" data-block>${esc(slide.body)}</div>
+      <div class="panel" data-block>
+        <div class="mono spec">${esc(slide.spec)}</div>
+        <div class="price" data-fit="1">${esc(slide.price)}</div>
+      </div>`;
+  } else if (slide.type === "what") {
+    inner = `
+      <div class="mono eyebrow" data-block>What it is</div>
+      <div class="headline" data-block data-fit="2">${esc(slide.headline)}</div>
+      <div class="lede" data-block>${esc(slide.body)}</div>
+      <div class="panel" data-block>
+        <div class="stat">${esc(slide.stat)}</div>
+        <div class="stat-label">${esc(slide.statLabel)}</div>
+      </div>`;
+  } else if (slide.type === "step") {
+    inner = `
+      <div class="step-num" data-block>${stepNo}</div>
+      <div class="step-title" data-block data-fit="1">${esc(slide.title)}</div>
+      <div class="rule step-rule"></div>
+      <div class="lede" data-block>${esc(slide.body)}</div>
+      <div class="tags" data-block>${slide.tags.map(t => `<span class="mono tag">${esc(t)}</span>`).join("")}</div>`;
+  } else if (slide.type === "cta") {
+    head = `<div class="wordmark" data-block>Shinsei · Crates</div><div class="seal" data-block>新生</div>`;
+    inner = `
+      <div class="big-kanji" data-block>新生</div>
+      <div class="headline" data-block data-fit="1">${esc(slide.headline)}</div>
+      <div class="lede" data-block>${esc(slide.body)}</div>
+      <div class="panel" data-block>
+        <div class="mono spec" style="color:var(--accent)">Build your crate</div>
+        <div class="site">${esc(site)}</div>
+        <div class="handle">${esc(handle)}</div>
+      </div>`;
+  }
+
+  document.getElementById("root").innerHTML = `
+    <div class="slide theme-${slide.theme || "ink"} ${slide.type}">
+      <div class="paper"></div>
+      <div class="frame-outer"></div>
+      <div class="frame-inner"></div>
+      <div class="content">
+        <div class="head">${head}</div>
+        <div class="body">${inner}</div>
+        <div class="foot" data-block><span>${esc(site).toUpperCase()}</span><span>${page}</span></div>
+      </div>
+    </div>`;
+};
+
+// Shrinks any data-fit element until it sits within its width and allowed line count.
+window.fitText = function () {
+  for (const el of document.querySelectorAll("[data-fit]")) {
+    const maxLines = Number(el.dataset.fit);
+    let size = parseFloat(getComputedStyle(el).fontSize);
+    const lineHeight = () => parseFloat(getComputedStyle(el).lineHeight) || size * 1.1;
+    const tooBig = () => el.scrollWidth > el.clientWidth + 1 ||
+      el.getBoundingClientRect().height > lineHeight() * maxLines + 2;
+    while (tooBig() && size > 24) { size -= 2; el.style.fontSize = size + "px"; }
+  }
+};
+
+// Returns every problem it can see: blocks leaving the safe area or overlapping each other.
+window.checkLayout = function () {
+  const safe = document.querySelector(".content").getBoundingClientRect();
+  const blocks = [...document.querySelectorAll("[data-block]")];
+  const problems = [];
+  const rects = blocks.map(el => {
+    const r = el.getBoundingClientRect();
+    // measure the ink, not just the box, so text spilling sideways is caught
+    const w = Math.max(r.width, el.scrollWidth);
+    return { el, left: r.left, top: r.top, right: r.left + w, bottom: r.bottom };
+  });
+  for (const r of rects) {
+    if (r.left < safe.left - 1 || r.right > safe.right + 1 || r.top < safe.top - 1 || r.bottom > safe.bottom + 1)
+      problems.push(`outside frame: "${r.el.textContent.trim().slice(0, 40)}"`);
+  }
+  for (let i = 0; i < rects.length; i++) for (let j = i + 1; j < rects.length; j++) {
+    const a = rects[i], b = rects[j];
+    if (a.left < b.right - 1 && b.left < a.right - 1 && a.top < b.bottom - 1 && b.top < a.bottom - 1)
+      problems.push(`overlap: "${a.el.textContent.trim().slice(0, 25)}" and "${b.el.textContent.trim().slice(0, 25)}"`);
+  }
+  return problems;
+};
+</script>
+</body>
+</html>
